@@ -18,3 +18,4 @@ Abrir `apps/landing/index.html` num servidor estático qualquer (ex.: `npx serve
 ## Pegadinhas
 - **Reduced motion**: o bloco `@media (prefers-reduced-motion: reduce)` no fim do `style.css` zera todas as animações. Qualquer elemento que nasce invisível e depende de animação pra aparecer (ex.: `.bm-node`, `.bm-edge` do hero) precisa de um estado final explícito ali, senão some.
 - Neste PC (Windows 11) os "Efeitos de animação" estão desligados → o navegador reporta reduced motion e as animações do site não rodam. Não é bug do site.
+- Subpastas de clientes (ex.: `/oficina_dos_guri/`) não ficam aqui: o `deploy-landing.yml` baixa o repo de cada uma na hora do build. Pra tirar uma do ar, remova a etapa dela do workflow. `/pizzaria-tertulia/` foi desativado em 31/10/2026 (o repo `bryanrory/tertulia-pizzaria-landing` continua existindo).
