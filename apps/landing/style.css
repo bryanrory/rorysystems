@@ -639,4 +639,10 @@ a.chan:hover b{ color: var(--cyan); }
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{ animation:none !important; transition:none !important; }
   .js .reveal{ opacity:1; transform:none; }
+  /* Sem animação, a logo do hero precisa nascer no estado final: senão os
+     nós ficam em opacity:0 e o traço sem desenhar (a logo some). O ponto
+     menta fica parado no quadrado do meio, como indicador de status. */
+  .bm-edge{ stroke-dashoffset:0; }
+  .bm-node{ opacity:1; }
+  .bm-walker{ offset-distance:50%; }
 }
