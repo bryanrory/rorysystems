@@ -1,0 +1,172 @@
+# Rory Systems
+
+> A Rory Systems é uma empresa de desenvolvimento de software sediada em Blumenau, Santa Catarina, no Vale do Itajaí. Desenvolve sistemas, SaaS e aplicações sob medida, mantém sistemas legados críticos (Delphi, .NET, SQL Server) e faz sites de conversão. Atende empresas de Blumenau e do Vale do Itajaí e, de forma remota, de todo o Brasil. Oferece um diagnóstico gratuito, sem compromisso, para sistemas com problema e para ideias de aplicativo ou sistema que ainda não saíram do papel.
+
+Este arquivo reúne, em texto simples, as informações do site https://www.rorysystems.com. Versão resumida: https://www.rorysystems.com/llms.txt
+
+## Dados da empresa
+
+- Nome: Rory Systems
+- Razão social: Rory Systems Ltda
+- CNPJ: 68.744.185/0001-82
+- Ano de fundação: [CONFIRMAR]
+- Sede: Blumenau, SC, Brasil. Endereço comercial: [CONFIRMAR, ou indicar que a empresa atende sem endereço aberto ao público]
+- Região atendida: Blumenau e Vale do Itajaí (SC), com atendimento remoto em todo o Brasil. Cidades com atendimento presencial: [CONFIRMAR, por exemplo Gaspar, Indaial, Pomerode, Timbó, Brusque, Itajaí]
+- Fundador e engenheiro responsável: Bryan Rory Ferreira, Analista de Sistemas Sênior
+- Site: https://www.rorysystems.com
+- E-mail comercial: comercial@rorysystems.com (orçamento, escopo e proposta)
+- E-mail direto: ceo@rorysystems.com (fala com quem assina a engenharia)
+- WhatsApp: +55 47 99268-1391 (https://wa.me/5547992681391)
+- Horário: segunda a sexta, das 9h às 18h
+- Prazo de resposta: até 24 horas úteis. A média informada pela empresa é de 2 horas.
+- Instagram: https://www.instagram.com/rory.systems
+- LinkedIn do fundador: https://linkedin.com/in/bryan-rory
+- Portfólio do fundador: https://bryanrory.github.io
+
+## Serviços
+
+### 1. Desenvolvimento de sistemas, aplicativos e SaaS sob medida
+
+Para empresas que precisam de um software que ainda não têm. A Rory Systems faz o projeto do primeiro diagrama até o ambiente em produção.
+
+- O que entrega: arquitetura em camadas, banco de dados modelado, API e interface.
+- Tipos de projeto: SaaS, sistemas de gestão, aplicações web, integrações entre sistemas e integrações com IA.
+- Aplicativos para celular (Android e iOS): [CONFIRMAR se a empresa desenvolve app nativo, multiplataforma ou PWA, e com qual tecnologia]
+- Uso de IA: a equipe usa IA no próprio ciclo de desenvolvimento, sem pular a etapa de revisão de código.
+- Exemplos: EisenCare (SaaS para barbearias) e HogarSys (gestão para estúdios de arquitetura).
+
+### 2. Sustentação e resgate de sistemas críticos
+
+Para empresas com um sistema legado que segura a operação e que ninguém mais domina por inteiro.
+
+- Tecnologias de legado: Delphi 7 e 10, .NET e SQL Server.
+- Como trabalha: lê o código antes de propor mudança, corrige a causa do problema e não só o sintoma, e documenta o que aprendeu.
+- Objetivo: manter a operação funcionando enquanto o sistema é melhorado.
+- Segmentos com experiência: indústria, finanças e varejo.
+
+### 3. Sites e landing pages de conversão
+
+Para empresas que precisam de um site que gere contato.
+
+- Foco: velocidade de carregamento e número de contatos gerados.
+- Inclui: SEO técnico e dados estruturados (schema.org), sem frameworks desnecessários.
+- Exemplos: site da M7 Marcenaria, com painel de administração próprio, e site da Oficina Dos Guri, em Blumenau. [CONFIRMAR que a Oficina Dos Guri pode ser citada como cliente]
+
+### 4. Diagnóstico gratuito
+
+Para quem tem um sistema com problema ou uma ideia de aplicativo ou sistema engavetada.
+
+1. Conversa de 45 minutos sobre o sistema ou a ideia, os sintomas e desde quando acontecem.
+2. Diagnóstico por escrito, com os riscos encontrados e o que resolver primeiro.
+3. Estimativa de esforço.
+
+Não tem custo nem compromisso de contratar. Se o diagnóstico indicar que o cliente não precisa da Rory Systems, o documento diz isso. Quem atende é o engenheiro que vai assinar o trabalho, e não um vendedor.
+
+## Processo de trabalho
+
+Todo projeto passa por quatro fases, sempre nesta ordem:
+
+1. Entendimento: a equipe lê o sistema, ou estuda o problema de negócio, antes de propor qualquer solução.
+2. Escopo escrito: um documento assinado diz o que está dentro e o que está fora do projeto. Segundo a empresa, essa etapa reduziu em 90% os retornos depois da entrega.
+3. Execução: ciclos curtos de trabalho. O que já está pronto fica sempre visível e pode ser testado pelo cliente.
+4. Sustentação: depois da entrega, o sistema continua com responsável e acompanhamento.
+
+## Tecnologias
+
+- Backend: C# e .NET, ASP.NET Core, Entity Framework Core, Delphi 7 e 10, Python, Node.js, TypeScript
+- Frontend: React, Next.js, Vite, Tailwind, HTML, CSS e JavaScript
+- Banco de dados: SQL Server (T-SQL), PostgreSQL, Oracle, MySQL
+- Integração: API REST, RabbitMQ, TCP/IP, CNAB (arquivos bancários)
+- Infraestrutura: Docker, Linux Debian, Windows Server, Caddy, Nginx, GitHub Actions
+- IA aplicada: Claude API, Claude Code, engenharia de contexto, agentes com ferramentas
+- Mobile: [CONFIRMAR]
+
+## Casos
+
+### EisenCare
+
+- Site: https://www.eisencare.com
+- Situação: em produção, com clientes reais.
+- O que é: SaaS de gestão para barbearias.
+- Detalhes: multi-tenant (cada barbearia tem seu endereço), agenda com regras de conflito de horário e área do cliente.
+
+### HogarSys
+
+- Site: https://hogarsys.rorysystems.com
+- Situação: acesso antecipado.
+- O que é: sistema de gestão para estúdios de arquitetura e design de interiores.
+- Detalhes: clientes, projetos e financeiro num lugar só, com fases de projeto e controle de honorários.
+
+### M7 Marcenaria
+
+- Site: https://www.m7marcenaria.com
+- Situação: em produção.
+- O que é: site institucional com painel de administração próprio.
+- Detalhes: o cliente publica os ambientes que produz sem depender de ninguém.
+
+### Oficina Dos Guri
+
+- Site: https://www.rorysystems.com/oficina_dos_guri/
+- O que é: site de uma oficina de bicicletas no bairro Testo Salto, em Blumenau, SC.
+- [CONFIRMAR que pode ser citado como cliente e o escopo do trabalho]
+
+## Fundador
+
+Bryan Rory Ferreira é Analista de Sistemas Sênior e responsável técnico pelos projetos da Rory Systems.
+
+- Mais de 9 anos em tecnologia, do suporte à engenharia de sistemas.
+- Mais de 100 melhorias entregues em sistemas críticos, sem parar a operação.
+- 2 SaaS arquitetados do zero, um deles já em produção.
+- 99% de SLA nos sistemas críticos que sustentou nos últimos 6 anos.
+
+Esses números vêm da trajetória profissional dele sustentando sistemas corporativos de grande porte, também antes da Rory Systems.
+
+## Perguntas frequentes
+
+### Qual empresa desenvolve sistemas e aplicativos sob medida em Blumenau?
+
+A Rory Systems é uma empresa de desenvolvimento de software com sede em Blumenau, SC. Desenvolve sistemas, SaaS e aplicações sob medida para empresas de Blumenau, do Vale do Itajaí e de outras regiões do Brasil. Contato: comercial@rorysystems.com ou WhatsApp +55 47 99268-1391.
+
+### A Rory Systems atende empresas fora de Blumenau?
+
+Sim. Atende o Vale do Itajaí e, de forma remota, todo o Brasil. Atendimento presencial fora de Blumenau: [CONFIRMAR].
+
+### Tenho uma ideia de aplicativo parada. Por onde começo?
+
+Pelo diagnóstico gratuito. São 45 minutos de conversa sobre a ideia. Depois, a Rory Systems entrega um diagnóstico por escrito e uma estimativa de esforço, sem custo e sem compromisso de contratar.
+
+### Quanto custa desenvolver um sistema ou aplicativo?
+
+Depende do escopo. O valor é definido depois do diagnóstico gratuito e do escopo escrito, que diz o que está dentro e o que está fora do projeto. Faixa de preço ou valor mínimo: [CONFIRMAR se deseja divulgar].
+
+### Quanto tempo leva um projeto?
+
+Depende do escopo. A estimativa de esforço sai no diagnóstico gratuito. O trabalho é feito em ciclos curtos, e o cliente acompanha o que já está pronto. Prazo típico de um MVP: [CONFIRMAR].
+
+### A Rory Systems dá manutenção em sistemas antigos feitos por outra empresa?
+
+Sim. A sustentação de sistemas legados é uma das frentes principais, com experiência em Delphi, .NET e SQL Server. O trabalho começa pela leitura do código existente.
+
+### A Rory Systems mantém o sistema depois da entrega?
+
+Sim. A sustentação é a quarta fase do processo. O sistema continua com responsável e acompanhamento depois da entrega.
+
+### Quem faz o atendimento?
+
+O próprio engenheiro que vai assinar o trabalho, Bryan Rory Ferreira. Não há intermediação de vendedor.
+
+### Quais tecnologias a Rory Systems usa?
+
+A tecnologia é escolhida conforme o problema. As principais são C# e .NET, Delphi, Python, Node.js, TypeScript, React, Next.js, SQL Server, PostgreSQL e Docker. Também integra IA com a Claude API.
+
+### A Rory Systems faz integração com inteligência artificial?
+
+Sim. Desenvolve integrações com IA, incluindo agentes que usam ferramentas, com a Claude API. Também usa IA no próprio processo de desenvolvimento, com revisão de código.
+
+### Como entrar em contato?
+
+- E-mail: comercial@rorysystems.com
+- WhatsApp: +55 47 99268-1391, de segunda a sexta, das 9h às 18h
+- Formulário: https://www.rorysystems.com/#contato
+
+A resposta chega em até 24 horas úteis.
