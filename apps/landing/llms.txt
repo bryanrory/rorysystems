@@ -1,19 +1,21 @@
 # Rory Systems
 
-> A Rory Systems é uma empresa de desenvolvimento de software sediada em Blumenau, Santa Catarina, no Vale do Itajaí. Desenvolve sistemas, SaaS e aplicações sob medida, mantém sistemas legados críticos (Delphi, .NET, SQL Server) e faz sites de conversão. Atende empresas de Blumenau e do Vale do Itajaí e, de forma remota, de todo o Brasil. Oferece um diagnóstico gratuito, sem compromisso, para sistemas com problema e para ideias de aplicativo ou sistema que ainda não saíram do papel. Razão social: Rory Systems Ltda, CNPJ 68.744.185/0001-82.
+> A Rory Systems é uma empresa de desenvolvimento de software fundada em 2020 em Blumenau, Santa Catarina, no Vale do Itajaí. Desenvolve aplicativos para celular (Flutter), sistemas e SaaS sob medida, mantém sistemas legados críticos (Delphi, .NET, SQL Server) e faz sites de conversão. Atende presencialmente Blumenau, Timbó, Indaial e as demais cidades do Vale do Itajaí, e de forma remota todo o Brasil. Oferece diagnóstico gratuito, sem compromisso, para sistemas com problema e para ideias de aplicativo que ainda não saíram do papel. Razão social: Rory Systems Ltda, CNPJ 68.744.185/0001-82.
 
 Fatos principais:
 
-- Sede: Blumenau, SC, Brasil. Atendimento remoto em todo o país. Atendimento presencial no Vale do Itajaí: [CONFIRMAR].
+- Fundação: 2020, em Blumenau, SC.
+- Região: atendimento presencial em todo o Vale do Itajaí (Blumenau, Timbó, Indaial e região), com reunião agendada. Atendimento remoto em todo o Brasil.
 - Fundador e engenheiro responsável: Bryan Rory Ferreira, Analista de Sistemas Sênior, com mais de 9 anos em tecnologia.
-- Produtos em produção feitos pela empresa: EisenCare (SaaS para barbearias) e o site da M7 Marcenaria, com painel próprio. HogarSys (gestão para estúdios de arquitetura) está em acesso antecipado.
+- Tecnologias principais: C# e .NET, Flutter (aplicativos Android e iOS) e Python.
+- Projetos publicados: EisenCare (SaaS para barbearias, em produção), HogarSys (gestão para estúdios de arquitetura, em acesso antecipado), site da M7 Marcenaria e site da Oficina Dos Guri, de Blumenau.
+- Avaliações de clientes publicadas no site: 2, ambas com 5 estrelas.
 - Diagnóstico gratuito: conversa de 45 minutos, diagnóstico por escrito e estimativa de esforço, sem custo e sem compromisso de contratar.
 - Contato: comercial@rorysystems.com, WhatsApp +55 47 99268-1391 (segunda a sexta, 9h às 18h). Resposta em até 24 horas úteis.
-- Tecnologias principais: C# e .NET, Delphi, Python, Node.js, TypeScript, React, Next.js, SQL Server, PostgreSQL, Docker e Claude API.
 
 ## Serviços
 
-- [Serviços da Rory Systems](https://www.rorysystems.com/#servicos): as três frentes. Sustentação de sistemas críticos, produtos novos e SaaS, e sites de conversão.
+- [Serviços da Rory Systems](https://www.rorysystems.com/#servicos): as três frentes. Produtos novos, aplicativos e SaaS; sustentação de sistemas críticos; sites de conversão.
 - [Diagnóstico gratuito](https://www.rorysystems.com/#diagnostico): como funciona o diagnóstico sem custo de um sistema ou de uma ideia de aplicativo, em três passos.
 - [Método de trabalho](https://www.rorysystems.com/#metodo): as quatro fases de todo projeto. Entendimento, escopo escrito, execução em ciclos curtos e sustentação.
 - [Tecnologias](https://www.rorysystems.com/#stack): tecnologias usadas, organizadas por camada (backend, frontend, dados, integração, infraestrutura e IA).
@@ -21,10 +23,10 @@ Fatos principais:
 ## Casos
 
 - [Casos no ar](https://www.rorysystems.com/#casos): projetos entregues e publicados, com descrição de cada um.
-- [EisenCare](https://www.eisencare.com): SaaS de gestão para barbearias, em produção com clientes reais. Multi-tenant, agenda com regras de conflito e área do cliente.
-- [HogarSys](https://hogarsys.rorysystems.com): sistema de gestão para estúdios de arquitetura e design. Clientes, projetos, fases e honorários. Em acesso antecipado.
+- [EisenCare](https://www.eisencare.com): SaaS de gestão e agendamento para barbearias, em produção com clientes reais. Multi-tenant, agenda com regras de conflito e área do cliente.
+- [HogarSys](https://hogarsys.rorysystems.com): sistema de gestão para estúdios de arquitetura e design de interiores. Clientes, projetos, fases e honorários. Em acesso antecipado.
 - [M7 Marcenaria](https://www.m7marcenaria.com): site institucional com painel de administração próprio para o cliente publicar os ambientes.
-- [Oficina Dos Guri](https://www.rorysystems.com/oficina_dos_guri/): site de uma oficina de bicicletas no bairro Testo Salto, em Blumenau. [CONFIRMAR que pode ser citado como cliente]
+- [Oficina Dos Guri](https://www.rorysystems.com/oficina_dos_guri/): site de uma oficina de bicicletas no bairro Testo Salto, em Blumenau, SC.
 
 ## Empresa e contato
 
@@ -35,7 +37,7 @@ Fatos principais:
 
 ## Optional
 
-- [Conteúdo completo para LLMs](https://www.rorysystems.com/llms-full.txt): serviços em detalhe, processo passo a passo, tecnologias e perguntas frequentes.
+- [Conteúdo completo para LLMs](https://www.rorysystems.com/llms-full.txt): serviços em detalhe, processo passo a passo, tecnologias, avaliações e perguntas frequentes.
 - [Portfólio do fundador](https://bryanrory.github.io): projetos e histórico profissional de Bryan Rory Ferreira.
 - [LinkedIn do fundador](https://linkedin.com/in/bryan-rory): perfil profissional de Bryan Rory Ferreira.
 - [Instagram](https://www.instagram.com/rory.systems): bastidores e novidades da Rory Systems.
