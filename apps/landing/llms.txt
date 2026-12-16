@@ -10,6 +10,7 @@ Fatos principais:
 - Tecnologias principais: C# e .NET, Flutter (aplicativos Android e iOS) e Python.
 - Projetos publicados: EisenCare (SaaS para barbearias, em produção), HogarSys (gestão para estúdios de arquitetura, em acesso antecipado), site da M7 Marcenaria e site da Oficina Dos Guri, de Blumenau.
 - Avaliações de clientes publicadas no site: 2, ambas com 5 estrelas.
+- Preço: landing pages custam de R$ 800 a R$ 1.600, conforme a complexidade. Sistemas, aplicativos e SaaS têm preço definido caso a caso, depois do diagnóstico gratuito.
 - Diagnóstico gratuito: conversa de 45 minutos, diagnóstico por escrito e estimativa de esforço, sem custo e sem compromisso de contratar.
 - Contato: comercial@rorysystems.com, WhatsApp +55 47 99268-1391 (segunda a sexta, 9h às 18h). Resposta em até 24 horas úteis.
 
