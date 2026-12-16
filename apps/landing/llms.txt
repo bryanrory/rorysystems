@@ -16,7 +16,11 @@ Fatos principais:
 
 ## Serviços
 
-- [Serviços da Rory Systems](https://www.rorysystems.com/#servicos): as três frentes. Produtos novos, aplicativos e SaaS; sustentação de sistemas críticos; sites de conversão.
+- [Desenvolvimento de aplicativos em Blumenau](https://www.rorysystems.com/desenvolvimento-de-aplicativos-blumenau/): aplicativos em Flutter para Android e iOS, sistemas e SaaS sob medida, e o diagnóstico gratuito para ideias engavetadas.
+- [Criação de sites em Blumenau](https://www.rorysystems.com/criacao-de-sites-blumenau/): landing pages de R$ 800 a R$ 1.600, com SEO técnico e foco em contato, e exemplos no ar.
+- [Sistema para barbearia](https://www.rorysystems.com/sistema-para-barbearia/): o EisenCare, sistema de agendamento e gestão para barbearias feito pela Rory Systems.
+- [Sistema para arquitetos](https://www.rorysystems.com/sistema-para-arquitetos/): o HogarSys, sistema de gestão para estúdios de arquitetura e design de interiores.
+- [Serviços da Rory Systems](https://www.rorysystems.com/#servicos): as três frentes na página inicial. Sites, aplicativos e sistemas sob medida, e sustentação de sistemas legados.
 - [Diagnóstico gratuito](https://www.rorysystems.com/#diagnostico): como funciona o diagnóstico sem custo de um sistema ou de uma ideia de aplicativo, em três passos.
 - [Método de trabalho](https://www.rorysystems.com/#metodo): as quatro fases de todo projeto. Entendimento, escopo escrito, execução em ciclos curtos e sustentação.
 - [Tecnologias](https://www.rorysystems.com/#stack): tecnologias usadas, organizadas por camada (backend, frontend, dados, integração, infraestrutura e IA).
@@ -31,7 +35,9 @@ Fatos principais:
 
 ## Empresa e contato
 
-- [Sobre o fundador](https://www.rorysystems.com/#autoridade): trajetória de Bryan Rory Ferreira, responsável técnico pelos projetos.
+- [Sobre a Rory Systems](https://www.rorysystems.com/sobre/): história da empresa desde 2020, trajetória do fundador Bryan Rory Ferreira e dados da empresa.
+- [Perguntas frequentes](https://www.rorysystems.com/faq/): respostas diretas sobre preço, prazo, tecnologia, região atendida e contato.
+- [Avaliações de clientes](https://www.rorysystems.com/#avaliacoes): as avaliações publicadas por clientes, com nota e profissão.
 - [Contato](https://www.rorysystems.com/#contato): formulário, e-mail comercial, e-mail direto e WhatsApp.
 - [WhatsApp comercial](https://wa.me/5547992681391): conversa direta com a Rory Systems, de segunda a sexta, das 9h às 18h.
 - [Links oficiais](https://www.rorysystems.com/links/): todos os canais da Rory Systems num lugar só.

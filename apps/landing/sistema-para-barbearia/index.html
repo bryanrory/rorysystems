@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script>
+/* Mesmo resolvedor de tema do index.html: escolha salva > sistema > escuro,
+   bloqueante no topo para não piscar. */
+(function(){
+  var root = document.documentElement;
+  var meta = document.querySelector('meta[name="theme-color"]');
+  function aplicar(tema){
+    root.setAttribute('data-theme', tema);
+    if (meta) meta.setAttribute('content', tema === 'light' ? '#FFFFFF' : '#0A0C10');
+  }
+  var salvo = null;
+  try { salvo = localStorage.getItem('rs-theme'); } catch (e) {}
+  if (salvo === 'light' || salvo === 'dark') { aplicar(salvo); }
+  else {
+    var sistemaClaro = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+    aplicar(sistemaClaro ? 'light' : 'dark');
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YHDV79T6ZQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  /* Consent Mode avançado, aprovado por padrão: só nega se o visitante
+     recusou no aviso de cookies (escolha em rs-consent, ver script.js). */
+  var consentimento = null;
+  try { consentimento = localStorage.getItem('rs-consent'); } catch (e) {}
+  gtag('consent', 'default', {
+    analytics_storage: consentimento === 'denied' ? 'denied' : 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  gtag('js', new Date());
+
+  gtag('config', 'G-YHDV79T6ZQ');
+</script>
+<title>Sistema de agendamento para barbearia | EisenCare, da Rory Systems</title>
+<meta name="description" content="EisenCare: sistema de agendamento e gestão para barbearias, desenvolvido em Blumenau, SC, pela Rory Systems. Agenda sem conflito de horário, área do cliente e endereço próprio." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.rorysystems.com/sistema-para-barbearia/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Sistema de agendamento para barbearia | EisenCare, da Rory Systems" />
+<meta property="og:description" content="EisenCare: sistema de agendamento e gestão para barbearias, desenvolvido em Blumenau, SC, pela Rory Systems. Agenda sem conflito de horário, área do cliente e endereço próprio." />
+<meta property="og:url" content="https://www.rorysystems.com/sistema-para-barbearia/" />
+<meta property="og:site_name" content="Rory Systems" />
+<meta property="og:image" content="https://www.rorysystems.com/assets/og/og-image.png" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" href="/assets/logo/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" href="/assets/logo/icon.png" />
+<link rel="apple-touch-icon" href="/assets/logo/icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0A0C10" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@500;600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/style.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.rorysystems.com/#empresa",
+      "name": "Rory Systems",
+      "url": "https://www.rorysystems.com/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "EisenCare",
+      "url": "https://www.eisencare.com",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "SaaS de agendamento e gestão para barbearias, multi-tenant, com agenda com regras de conflito e área do cliente.",
+      "creator": {
+        "@id": "https://www.rorysystems.com/#empresa"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "André dos Santos"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": 5,
+            "bestRating": 5
+          },
+          "reviewBody": "Incrível como a rotina de trabalho melhorou após começar usar a plataforma de agendamento para barbearias, fácil acesso aos clientes para facilitar o acesso aos serviços comigo na barbearia e principalmente a mim como empreendedor na organização."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.rorysystems.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sistema para barbearia",
+          "item": "https://www.rorysystems.com/sistema-para-barbearia/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <linearGradient id="rs-grad" x1="0" y1="64" x2="64" y2="0">
+      <stop offset="0" stop-color="#2C4A7C"/><stop offset="1" stop-color="#3ED6E0"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="bar">
+  <div class="bar__in">
+    <a class="brand" href="/" aria-label="Rory Systems, página inicial">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M18,44 L34,24 L50,44" fill="none" stroke="url(#rs-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect class="brand-mark-edge" x="10" y="36" width="16" height="16" rx="4" stroke="url(#rs-grad)" stroke-width="2.5"/>
+        <rect x="26" y="16" width="16" height="16" rx="4" fill="url(#rs-grad)"/>
+        <rect class="brand-mark-edge" x="42" y="36" width="16" height="16" rx="4" stroke="url(#rs-grad)" stroke-width="2.5"/>
+        <circle class="brand-mark-dot" cx="42" cy="18" r="3"/>
+      </svg>
+      <span class="brand__w"><span class="brand__r">Rory</span><span class="brand__s">SYSTEMS</span></span>
+    </a>
+    <div class="bar__social">
+      <a class="icon-link" href="https://www.instagram.com/rory.systems" target="_blank" rel="noopener" aria-label="Instagram da Rory Systems" title="@rory.systems">
+        <svg viewBox="0 0 24 24" fill="none" stroke="url(#ig-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs><linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".6" stop-color="#D62976"/><stop offset=".85" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#962FBF" stroke="none"/></svg>
+      </a>
+      <a class="icon-link icon-link--wa" href="https://wa.me/5547992681391" target="_blank" rel="noopener" aria-label="WhatsApp da Rory Systems" title="(47) 99268-1391">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9l-5.05.9"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      </a>
+    </div>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="/#servicos">Serviços</a>
+      <a href="/#casos">Casos</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="/faq/">Perguntas</a>
+    </nav>
+    <a class="btn btn--primary btn--sm nav-cta" href="/#contato">Falar com especialista</a>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar para tema claro">
+      <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8l1.8-1.8M18 6l1.8-1.8"/></svg>
+      <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+    </button>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mnav" id="mnav">
+    <a href="/#servicos">Serviços</a>
+    <a href="/#casos">Casos</a>
+    <a href="/sobre/">Sobre</a>
+    <a href="/faq/">Perguntas frequentes</a>
+    <a href="https://www.instagram.com/rory.systems" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://wa.me/5547992681391" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn--primary" href="/#contato">Falar com especialista</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero hero--page">
+    <div class="shell">
+      <p class="eyebrow">Barbearias · EisenCare</p>
+      <h1>Sistema de agendamento e gestão para <em>barbearia</em></h1>
+      <p class="hero__lede">O EisenCare é o sistema para barbearias desenvolvido pela Rory Systems, de Blumenau. Está em produção, com barbearias usando no dia a dia.</p>
+      <div class="hero__cta"><a class="btn btn--primary" href="https://www.eisencare.com" target="_blank" rel="noopener">Conhecer o EisenCare</a><a class="btn btn--ghost" href="https://wa.me/5547992681391?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20o%20sistema%20para%20barbearia." target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a></div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="section__head reveal">
+      <p class="eyebrow">O que ele faz</p>
+      <h2 class="section__title">Feito para a rotina da barbearia</h2>
+    </div>
+    <div class="services services--3">
+    <article class="svc reveal">
+        <p class="svc__badge">Agenda</p>
+        <h3 class="svc__h">Agendamento sem conflito</h3>
+        <p class="svc__p">A agenda tem regras de conflito de horário, para dois clientes não caírem no mesmo horário com o mesmo profissional.</p>
+      </article>
+    <article class="svc reveal">
+        <p class="svc__badge">Cliente</p>
+        <h3 class="svc__h">Área do cliente</h3>
+        <p class="svc__p">O cliente da barbearia tem acesso próprio aos serviços e aos horários.</p>
+      </article>
+    <article class="svc reveal">
+        <p class="svc__badge">Endereço próprio</p>
+        <h3 class="svc__h">Cada barbearia com seu link</h3>
+        <p class="svc__p">O sistema é multi-tenant: cada barbearia tem seu endereço e seus dados separados das outras.</p>
+      </article>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="section__head reveal">
+      <p class="eyebrow">Quem usa</p>
+      <h2 class="section__title">O que diz quem usa</h2>
+    </div>
+    <div class="reviews reveal">
+      <figure class="review">
+          <div class="review__stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" aria-hidden="true" class="is-on"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="is-on"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="is-on"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="is-on"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="is-on"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></div>
+          <blockquote class="review__q">Incrível como a rotina de trabalho melhorou após começar usar a plataforma de agendamento para barbearias, fácil acesso aos clientes para facilitar o acesso aos serviços comigo na barbearia e principalmente a mim como empreendedor na organização.</blockquote>
+          <figcaption class="review__who"><span class="review__av" aria-hidden="true">AS</span><span><span class="review__n">André dos Santos</span><span class="review__p">Barbeiro empreendedor</span></span></figcaption>
+        </figure>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="section__head reveal">
+      <p class="eyebrow">Sob medida</p>
+      <h2 class="section__title">Precisa de algo diferente?</h2>
+    </div>
+    <div class="prose reveal"><p>Se a sua barbearia, salão ou clínica precisa de um fluxo que um sistema pronto não cobre, a Rory Systems também desenvolve sob medida. O primeiro passo é o <a href="/#diagnostico">diagnóstico gratuito</a>.</p></div>
+  </section>
+  <section class="section shell">
+    <div class="cta-final reveal">
+      <p class="eyebrow" style="justify-content:center">Próximo passo</p>
+      <h2>Quer organizar a agenda da barbearia?</h2>
+      <p>Fale com quem desenvolveu o sistema.</p>
+      <div class="hero__cta" style="justify-content:center">
+        <a class="btn btn--primary" href="https://wa.me/5547992681391?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20o%20sistema%20para%20barbearia." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn--ghost" href="/#contato">Mandar mensagem pelo site</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <nav class="foot__nav" aria-label="Páginas do site">
+      <a href="/criacao-de-sites-blumenau/">Criação de sites em Blumenau</a>
+      <a href="/desenvolvimento-de-aplicativos-blumenau/">Aplicativos em Blumenau</a>
+      <a href="/sistema-para-barbearia/">Sistema para barbearia</a>
+      <a href="/sistema-para-arquitetos/">Sistema para arquitetos</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="/faq/">Perguntas frequentes</a>
+    </nav>
+    <div class="foot__in">
+      <span>© 2026 Rory Systems · Blumenau, SC · desde 2020</span>
+      <span>Rory Systems Ltda · <span class="foot__nw">CNPJ 68.744.185/0001-82</span></span>
+      <span>rorysystems.com · <a class="foot__link" href="https://www.instagram.com/rory.systems" target="_blank" rel="noopener">@rory.systems</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>

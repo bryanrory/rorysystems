@@ -4,6 +4,15 @@
 
 Este arquivo reúne, em texto simples, as informações do site https://www.rorysystems.com. Versão resumida: https://www.rorysystems.com/llms.txt
 
+Páginas do site:
+
+- Aplicativos e sistemas em Blumenau: https://www.rorysystems.com/desenvolvimento-de-aplicativos-blumenau/
+- Criação de sites em Blumenau: https://www.rorysystems.com/criacao-de-sites-blumenau/
+- Sistema para barbearia (EisenCare): https://www.rorysystems.com/sistema-para-barbearia/
+- Sistema para arquitetos (HogarSys): https://www.rorysystems.com/sistema-para-arquitetos/
+- Sobre a empresa e o fundador: https://www.rorysystems.com/sobre/
+- Perguntas frequentes: https://www.rorysystems.com/faq/
+
 ## Dados da empresa
 
 - Nome: Rory Systems

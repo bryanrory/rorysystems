@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script>
+/* Mesmo resolvedor de tema do index.html: escolha salva > sistema > escuro,
+   bloqueante no topo para não piscar. */
+(function(){
+  var root = document.documentElement;
+  var meta = document.querySelector('meta[name="theme-color"]');
+  function aplicar(tema){
+    root.setAttribute('data-theme', tema);
+    if (meta) meta.setAttribute('content', tema === 'light' ? '#FFFFFF' : '#0A0C10');
+  }
+  var salvo = null;
+  try { salvo = localStorage.getItem('rs-theme'); } catch (e) {}
+  if (salvo === 'light' || salvo === 'dark') { aplicar(salvo); }
+  else {
+    var sistemaClaro = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+    aplicar(sistemaClaro ? 'light' : 'dark');
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YHDV79T6ZQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  /* Consent Mode avançado, aprovado por padrão: só nega se o visitante
+     recusou no aviso de cookies (escolha em rs-consent, ver script.js). */
+  var consentimento = null;
+  try { consentimento = localStorage.getItem('rs-consent'); } catch (e) {}
+  gtag('consent', 'default', {
+    analytics_storage: consentimento === 'denied' ? 'denied' : 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  gtag('js', new Date());
+
+  gtag('config', 'G-YHDV79T6ZQ');
+</script>
+<title>Perguntas frequentes | Rory Systems, Blumenau (SC)</title>
+<meta name="description" content="Quanto custa um site, um sistema ou um aplicativo, em que tecnologia, quanto tempo leva e como é o atendimento da Rory Systems em Blumenau e no Vale do Itajaí." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.rorysystems.com/faq/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Perguntas frequentes | Rory Systems, Blumenau (SC)" />
+<meta property="og:description" content="Quanto custa um site, um sistema ou um aplicativo, em que tecnologia, quanto tempo leva e como é o atendimento da Rory Systems em Blumenau e no Vale do Itajaí." />
+<meta property="og:url" content="https://www.rorysystems.com/faq/" />
+<meta property="og:site_name" content="Rory Systems" />
+<meta property="og:image" content="https://www.rorysystems.com/assets/og/og-image.png" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" href="/assets/logo/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" href="/assets/logo/icon.png" />
+<link rel="apple-touch-icon" href="/assets/logo/icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0A0C10" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@500;600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/style.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.rorysystems.com/#empresa",
+      "name": "Rory Systems",
+      "url": "https://www.rorysystems.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual empresa desenvolve aplicativos e sistemas sob medida em Blumenau?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Rory Systems, fundada em 2020 em Blumenau, SC. Desenvolve aplicativos em Flutter, sistemas e SaaS sob medida e sites para empresas de Blumenau, do Vale do Itajaí e de outras regiões do Brasil. Contato: comercial@rorysystems.com ou WhatsApp (47) 99268-1391."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quem faz sistema sob medida no Vale do Itajaí?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Rory Systems atende presencialmente todo o Vale do Itajaí, principalmente Blumenau, Timbó e Indaial, com reunião agendada. Faz sistemas de gestão, SaaS, aplicativos e integrações, e dá manutenção em sistemas antigos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A Rory Systems atende empresas fora de Blumenau?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Atende presencialmente todo o Vale do Itajaí, com reunião agendada, e de forma remota todo o Brasil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto custa uma landing page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De R$ 800 a R$ 1.600. O valor depende da complexidade da página e é combinado antes de começar. Veja a página criação de sites em Blumenau."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto custa desenvolver um sistema ou aplicativo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não há preço fixo. Sistemas e aplicativos que precisam de infraestrutura, banco de dados e integrações variam muito conforme o que o cliente precisa. O valor é definido depois do diagnóstico gratuito e do escopo escrito, que diz o que está dentro e o que está fora do projeto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tenho uma ideia de aplicativo parada. Por onde começo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pelo diagnóstico gratuito. São 45 minutos de conversa sobre a ideia. Depois, você recebe um diagnóstico por escrito e uma estimativa de esforço, sem custo e sem compromisso de contratar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Em que tecnologia a Rory Systems faz aplicativos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Principalmente em Flutter, que gera o aplicativo para Android e iOS a partir do mesmo código. A escolha final depende do que o aplicativo precisa fazer. A parte de servidor costuma ser feita em C# e .NET ou em Python."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva um projeto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende do escopo. A estimativa de esforço sai no diagnóstico gratuito. O trabalho é feito em ciclos curtos, e você acompanha o que já está pronto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês dão manutenção em sistemas feitos por outra empresa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A manutenção de sistemas antigos é uma das frentes principais, com experiência em Delphi, .NET e SQL Server. O trabalho começa pela leitura do código que já existe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O sistema tem acompanhamento depois da entrega?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A sustentação é a última fase do processo. Depois da entrega, o sistema continua com responsável e acompanhamento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quem faz o atendimento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O próprio engenheiro que vai assinar o trabalho, Bryan Rory Ferreira, fundador da Rory Systems. Não há vendedor no meio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês fazem integração com inteligência artificial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A Rory Systems desenvolve integrações com IA, incluindo agentes que usam ferramentas, com a Claude API. Também usa IA no próprio processo de desenvolvimento, sempre com revisão de código."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como entrar em contato?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pelo WhatsApp (47) 99268-1391, de segunda a sexta, das 9h às 18h, pelo e-mail comercial@rorysystems.com ou pelo formulário do site. A resposta chega em até 24 horas úteis."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.rorysystems.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Perguntas frequentes",
+          "item": "https://www.rorysystems.com/faq/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <linearGradient id="rs-grad" x1="0" y1="64" x2="64" y2="0">
+      <stop offset="0" stop-color="#2C4A7C"/><stop offset="1" stop-color="#3ED6E0"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="bar">
+  <div class="bar__in">
+    <a class="brand" href="/" aria-label="Rory Systems, página inicial">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M18,44 L34,24 L50,44" fill="none" stroke="url(#rs-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect class="brand-mark-edge" x="10" y="36" width="16" height="16" rx="4" stroke="url(#rs-grad)" stroke-width="2.5"/>
+        <rect x="26" y="16" width="16" height="16" rx="4" fill="url(#rs-grad)"/>
+        <rect class="brand-mark-edge" x="42" y="36" width="16" height="16" rx="4" stroke="url(#rs-grad)" stroke-width="2.5"/>
+        <circle class="brand-mark-dot" cx="42" cy="18" r="3"/>
+      </svg>
+      <span class="brand__w"><span class="brand__r">Rory</span><span class="brand__s">SYSTEMS</span></span>
+    </a>
+    <div class="bar__social">
+      <a class="icon-link" href="https://www.instagram.com/rory.systems" target="_blank" rel="noopener" aria-label="Instagram da Rory Systems" title="@rory.systems">
+        <svg viewBox="0 0 24 24" fill="none" stroke="url(#ig-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs><linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".6" stop-color="#D62976"/><stop offset=".85" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#962FBF" stroke="none"/></svg>
+      </a>
+      <a class="icon-link icon-link--wa" href="https://wa.me/5547992681391" target="_blank" rel="noopener" aria-label="WhatsApp da Rory Systems" title="(47) 99268-1391">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9l-5.05.9"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      </a>
+    </div>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="/#servicos">Serviços</a>
+      <a href="/#casos">Casos</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="/faq/">Perguntas</a>
+    </nav>
+    <a class="btn btn--primary btn--sm nav-cta" href="/#contato">Falar com especialista</a>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar para tema claro">
+      <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8l1.8-1.8M18 6l1.8-1.8"/></svg>
+      <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+    </button>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mnav" id="mnav">
+    <a href="/#servicos">Serviços</a>
+    <a href="/#casos">Casos</a>
+    <a href="/sobre/">Sobre</a>
+    <a href="/faq/">Perguntas frequentes</a>
+    <a href="https://www.instagram.com/rory.systems" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://wa.me/5547992681391" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn--primary" href="/#contato">Falar com especialista</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero hero--page">
+    <div class="shell">
+      <p class="eyebrow">Perguntas frequentes</p>
+      <h1>Perguntas <em>frequentes</em></h1>
+      <p class="hero__lede">Respostas diretas sobre preço, prazo, tecnologia e atendimento da Rory Systems, empresa de software de Blumenau, SC.</p>
+      
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="faq reveal">
+      <details class="qa">
+        <summary>Qual empresa desenvolve aplicativos e sistemas sob medida em Blumenau?</summary>
+        <div class="qa__a">A Rory Systems, fundada em 2020 em Blumenau, SC. Desenvolve aplicativos em Flutter, sistemas e SaaS sob medida e sites para empresas de Blumenau, do Vale do Itajaí e de outras regiões do Brasil. Contato: comercial@rorysystems.com ou WhatsApp (47) 99268-1391.</div>
+      </details>
+      <details class="qa">
+        <summary>Quem faz sistema sob medida no Vale do Itajaí?</summary>
+        <div class="qa__a">A Rory Systems atende presencialmente todo o Vale do Itajaí, principalmente Blumenau, Timbó e Indaial, com reunião agendada. Faz sistemas de gestão, SaaS, aplicativos e integrações, e dá manutenção em sistemas antigos.</div>
+      </details>
+      <details class="qa">
+        <summary>A Rory Systems atende empresas fora de Blumenau?</summary>
+        <div class="qa__a">Sim. Atende presencialmente todo o Vale do Itajaí, com reunião agendada, e de forma remota todo o Brasil.</div>
+      </details>
+      <details class="qa">
+        <summary>Quanto custa uma landing page?</summary>
+        <div class="qa__a">De R$ 800 a R$ 1.600. O valor depende da complexidade da página e é combinado antes de começar. Veja a página <a href="/criacao-de-sites-blumenau/">criação de sites em Blumenau</a>.</div>
+      </details>
+      <details class="qa">
+        <summary>Quanto custa desenvolver um sistema ou aplicativo?</summary>
+        <div class="qa__a">Não há preço fixo. Sistemas e aplicativos que precisam de infraestrutura, banco de dados e integrações variam muito conforme o que o cliente precisa. O valor é definido depois do diagnóstico gratuito e do escopo escrito, que diz o que está dentro e o que está fora do projeto.</div>
+      </details>
+      <details class="qa">
+        <summary>Tenho uma ideia de aplicativo parada. Por onde começo?</summary>
+        <div class="qa__a">Pelo diagnóstico gratuito. São 45 minutos de conversa sobre a ideia. Depois, você recebe um diagnóstico por escrito e uma estimativa de esforço, sem custo e sem compromisso de contratar.</div>
+      </details>
+      <details class="qa">
+        <summary>Em que tecnologia a Rory Systems faz aplicativos?</summary>
+        <div class="qa__a">Principalmente em Flutter, que gera o aplicativo para Android e iOS a partir do mesmo código. A escolha final depende do que o aplicativo precisa fazer. A parte de servidor costuma ser feita em C# e .NET ou em Python.</div>
+      </details>
+      <details class="qa">
+        <summary>Quanto tempo leva um projeto?</summary>
+        <div class="qa__a">Depende do escopo. A estimativa de esforço sai no diagnóstico gratuito. O trabalho é feito em ciclos curtos, e você acompanha o que já está pronto.</div>
+      </details>
+      <details class="qa">
+        <summary>Vocês dão manutenção em sistemas feitos por outra empresa?</summary>
+        <div class="qa__a">Sim. A manutenção de sistemas antigos é uma das frentes principais, com experiência em Delphi, .NET e SQL Server. O trabalho começa pela leitura do código que já existe.</div>
+      </details>
+      <details class="qa">
+        <summary>O sistema tem acompanhamento depois da entrega?</summary>
+        <div class="qa__a">Sim. A sustentação é a última fase do processo. Depois da entrega, o sistema continua com responsável e acompanhamento.</div>
+      </details>
+      <details class="qa">
+        <summary>Quem faz o atendimento?</summary>
+        <div class="qa__a">O próprio engenheiro que vai assinar o trabalho, Bryan Rory Ferreira, fundador da Rory Systems. Não há vendedor no meio.</div>
+      </details>
+      <details class="qa">
+        <summary>Vocês fazem integração com inteligência artificial?</summary>
+        <div class="qa__a">Sim. A Rory Systems desenvolve integrações com IA, incluindo agentes que usam ferramentas, com a Claude API. Também usa IA no próprio processo de desenvolvimento, sempre com revisão de código.</div>
+      </details>
+      <details class="qa">
+        <summary>Como entrar em contato?</summary>
+        <div class="qa__a">Pelo WhatsApp (47) 99268-1391, de segunda a sexta, das 9h às 18h, pelo e-mail comercial@rorysystems.com ou pelo <a href="/#contato">formulário do site</a>. A resposta chega em até 24 horas úteis.</div>
+      </details>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="cta-final reveal">
+      <p class="eyebrow" style="justify-content:center">Próximo passo</p>
+      <h2>Não achou sua pergunta?</h2>
+      <p>Pergunte direto para quem vai fazer o trabalho.</p>
+      <div class="hero__cta" style="justify-content:center">
+        <a class="btn btn--primary" href="https://wa.me/5547992681391?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20a%20Rory%20Systems." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn--ghost" href="/#contato">Mandar mensagem pelo site</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <nav class="foot__nav" aria-label="Páginas do site">
+      <a href="/criacao-de-sites-blumenau/">Criação de sites em Blumenau</a>
+      <a href="/desenvolvimento-de-aplicativos-blumenau/">Aplicativos em Blumenau</a>
+      <a href="/sistema-para-barbearia/">Sistema para barbearia</a>
+      <a href="/sistema-para-arquitetos/">Sistema para arquitetos</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="/faq/">Perguntas frequentes</a>
+    </nav>
+    <div class="foot__in">
+      <span>© 2026 Rory Systems · Blumenau, SC · desde 2020</span>
+      <span>Rory Systems Ltda · <span class="foot__nw">CNPJ 68.744.185/0001-82</span></span>
+      <span>rorysystems.com · <a class="foot__link" href="https://www.instagram.com/rory.systems" target="_blank" rel="noopener">@rory.systems</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>

@@ -128,6 +128,24 @@
     rodape.appendChild(linkCookies);
   }
 
+  /* ---- medição de contato ------------------------------------------------- */
+  /* Registra no GA4 cada clique em WhatsApp, e-mail ou Instagram, com a
+     página de origem. Sem isso não dá para saber quantos contatos vêm do
+     site. Listener único no documento: vale para links criados depois. */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || typeof window.gtag !== 'function') return;
+    var href = a.getAttribute('href') || '';
+    var canal = /wa\.me|api\.whatsapp\.com/.test(href) ? 'whatsapp'
+      : href.indexOf('mailto:') === 0 ? 'email'
+      : /instagram\.com/.test(href) ? 'instagram' : null;
+    if (!canal) return;
+    window.gtag('event', 'contato_' + canal, {
+      pagina: location.pathname,
+      link_text: (a.textContent || '').trim().slice(0, 60),
+    });
+  });
+
   /* ---- revelação em scroll ------------------------------------------------ */
   var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var alvos = document.querySelectorAll('.reveal');
@@ -151,8 +169,10 @@
 
   /* ---- avaliações -------------------------------------------------------- */
   /* Busca as avaliações aprovadas no Worker apps/review-worker e monta os
-     cards. Dado de cliente entra só por textContent, nunca como HTML. Sem
-     avaliação ou com falha de rede, a seção continua escondida. */
+     cards. Dado de cliente entra só por textContent, nunca como HTML. As
+     avaliações já vêm escritas no HTML (para quem não roda JS, como os
+     robôs de busca); com resposta do Worker, a lista é trocada pela atual.
+     Sem avaliação ou com falha de rede, fica a versão do HTML. */
   var secaoAvaliacoes = document.getElementById('avaliacoes');
   var listaAvaliacoes = document.getElementById('reviews-list');
 
@@ -227,6 +247,7 @@
       .then(function (data) {
         var itens = data && data.success && Array.isArray(data.itens) ? data.itens : [];
         if (!itens.length) return;
+        listaAvaliacoes.textContent = '';
         itens.forEach(function (av) { listaAvaliacoes.appendChild(cardDe(av)); });
         secaoAvaliacoes.hidden = false;
       })
@@ -342,6 +363,9 @@
         })
         .then(function (res) {
           if (res.ok && res.data.success) {
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'generate_lead', { metodo: 'formulario', assunto: dados.assunto || '' });
+            }
             form.reset();
             msg.textContent = 'Mensagem enviada. Respondemos em até 24 horas úteis.';
             msg.className = 'form-msg is-ok';

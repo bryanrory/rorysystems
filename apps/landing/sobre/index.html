@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script>
+/* Mesmo resolvedor de tema do index.html: escolha salva > sistema > escuro,
+   bloqueante no topo para não piscar. */
+(function(){
+  var root = document.documentElement;
+  var meta = document.querySelector('meta[name="theme-color"]');
+  function aplicar(tema){
+    root.setAttribute('data-theme', tema);
+    if (meta) meta.setAttribute('content', tema === 'light' ? '#FFFFFF' : '#0A0C10');
+  }
+  var salvo = null;
+  try { salvo = localStorage.getItem('rs-theme'); } catch (e) {}
+  if (salvo === 'light' || salvo === 'dark') { aplicar(salvo); }
+  else {
+    var sistemaClaro = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+    aplicar(sistemaClaro ? 'light' : 'dark');
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YHDV79T6ZQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  /* Consent Mode avançado, aprovado por padrão: só nega se o visitante
+     recusou no aviso de cookies (escolha em rs-consent, ver script.js). */
+  var consentimento = null;
+  try { consentimento = localStorage.getItem('rs-consent'); } catch (e) {}
+  gtag('consent', 'default', {
+    analytics_storage: consentimento === 'denied' ? 'denied' : 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  gtag('js', new Date());
+
+  gtag('config', 'G-YHDV79T6ZQ');
+</script>
+<title>Sobre a Rory Systems | Empresa de software em Blumenau desde 2020</title>
+<meta name="description" content="A Rory Systems foi fundada em 2020, em Blumenau, SC, por Bryan Rory Ferreira. Aplicativos, sistemas sob medida e sites para empresas do Vale do Itajaí e de todo o Brasil." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.rorysystems.com/sobre/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Sobre a Rory Systems | Empresa de software em Blumenau desde 2020" />
+<meta property="og:description" content="A Rory Systems foi fundada em 2020, em Blumenau, SC, por Bryan Rory Ferreira. Aplicativos, sistemas sob medida e sites para empresas do Vale do Itajaí e de todo o Brasil." />
+<meta property="og:url" content="https://www.rorysystems.com/sobre/" />
+<meta property="og:site_name" content="Rory Systems" />
+<meta property="og:image" content="https://www.rorysystems.com/assets/og/og-image.png" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" href="/assets/logo/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" href="/assets/logo/icon.png" />
+<link rel="apple-touch-icon" href="/assets/logo/icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0A0C10" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=IBM+Plex+Mono:wght@500;600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/style.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.rorysystems.com/#empresa",
+      "name": "Rory Systems",
+      "url": "https://www.rorysystems.com/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.rorysystems.com/sobre/#bryan",
+      "name": "Bryan Rory Ferreira",
+      "jobTitle": "Analista de Sistemas Sênior",
+      "worksFor": {
+        "@id": "https://www.rorysystems.com/#empresa"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Blumenau",
+        "addressRegion": "SC",
+        "addressCountry": "BR"
+      },
+      "sameAs": [
+        "https://linkedin.com/in/bryan-rory",
+        "https://bryanrory.github.io"
+      ],
+      "knowsAbout": [
+        "C#",
+        ".NET",
+        "Flutter",
+        "Python",
+        "Delphi",
+        "SQL Server",
+        "Desenvolvimento de software"
+      ]
+    },
+    {
+      "@type": "AboutPage",
+      "url": "https://www.rorysystems.com/sobre/",
+      "name": "Sobre a Rory Systems",
+      "about": {
+        "@id": "https://www.rorysystems.com/#empresa"
+      },
+      "mainEntity": {
+        "@id": "https://www.rorysystems.com/sobre/#bryan"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://www.rorysystems.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sobre",
+          "item": "https://www.rorysystems.com/sobre/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <linearGradient id="rs-grad" x1="0" y1="64" x2="64" y2="0">
+      <stop offset="0" stop-color="#2C4A7C"/><stop offset="1" stop-color="#3ED6E0"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="bar">
+  <div class="bar__in">
+    <a class="brand" href="/" aria-label="Rory Systems, página inicial">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M18,44 L34,24 L50,44" fill="none" stroke="url(#rs-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect class="brand-mark-edge" x="10" y="36" width="16" height="16" rx="4" stroke="url(#rs-grad)" stroke-width="2.5"/>
+        <rect x="26" y="16" width="16" height="16" rx="4" fill="url(#rs-grad)"/>
+        <rect class="brand-mark-edge" x="42" y="36" width="16" height="16" rx="4" stroke="url(#rs-grad)" stroke-width="2.5"/>
+        <circle class="brand-mark-dot" cx="42" cy="18" r="3"/>
+      </svg>
+      <span class="brand__w"><span class="brand__r">Rory</span><span class="brand__s">SYSTEMS</span></span>
+    </a>
+    <div class="bar__social">
+      <a class="icon-link" href="https://www.instagram.com/rory.systems" target="_blank" rel="noopener" aria-label="Instagram da Rory Systems" title="@rory.systems">
+        <svg viewBox="0 0 24 24" fill="none" stroke="url(#ig-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs><linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".6" stop-color="#D62976"/><stop offset=".85" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#962FBF" stroke="none"/></svg>
+      </a>
+      <a class="icon-link icon-link--wa" href="https://wa.me/5547992681391" target="_blank" rel="noopener" aria-label="WhatsApp da Rory Systems" title="(47) 99268-1391">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9l-5.05.9"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      </a>
+    </div>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="/#servicos">Serviços</a>
+      <a href="/#casos">Casos</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="/faq/">Perguntas</a>
+    </nav>
+    <a class="btn btn--primary btn--sm nav-cta" href="/#contato">Falar com especialista</a>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar para tema claro">
+      <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8l1.8-1.8M18 6l1.8-1.8"/></svg>
+      <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+    </button>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mnav" id="mnav">
+    <a href="/#servicos">Serviços</a>
+    <a href="/#casos">Casos</a>
+    <a href="/sobre/">Sobre</a>
+    <a href="/faq/">Perguntas frequentes</a>
+    <a href="https://www.instagram.com/rory.systems" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://wa.me/5547992681391" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn--primary" href="/#contato">Falar com especialista</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero hero--page">
+    <div class="shell">
+      <p class="eyebrow">Sobre</p>
+      <h1>Uma empresa de software de <em>Blumenau</em>, com nome e rosto</h1>
+      <p class="hero__lede">A Rory Systems foi fundada em 2020, em Blumenau, por Bryan Rory Ferreira. Quem atende é quem desenvolve e quem assina o trabalho.</p>
+      
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="who reveal">
+      <div class="who__photo"><span class="who__ini" aria-hidden="true">BR</span><img src="/assets/perfil/bryan.png" alt="Foto de Bryan Rory Ferreira" width="144" height="144" onerror="this.remove()" /></div>
+      <div>
+        <h2 class="who__name">Bryan Rory Ferreira</h2>
+        <p class="who__role">Fundador · Analista de Sistemas Sênior</p>
+        <div class="prose">
+          <p>Bryan trabalha com tecnologia há mais de 9 anos. Começou no suporte e chegou à engenharia de sistemas, sustentando sistemas corporativos de grande porte que não podiam parar.</p>
+          <p>Em 2020 fundou a Rory Systems para levar essa experiência a empresas de todos os tamanhos: da indústria que depende de um sistema antigo à barbearia que precisa organizar a agenda.</p>
+          <p>Hoje a empresa faz aplicativos em Flutter, sistemas e SaaS sob medida, manutenção de sistemas legados e sites. As tecnologias principais são C# e .NET, Flutter e Python.</p>
+        </div>
+        <div class="who__cta">
+          <a class="btn btn--ghost btn--sm" href="https://linkedin.com/in/bryan-rory" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--ghost btn--sm" href="https://bryanrory.github.io" target="_blank" rel="noopener">Portfólio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="section__head reveal">
+      <p class="eyebrow">Trajetória</p>
+      <h2 class="section__title">Números da carreira do fundador</h2>
+      <p class="lede">Esses números vêm da carreira de Bryan sustentando sistemas corporativos, também antes da Rory Systems.</p>
+    </div>
+    <div class="proof__grid proof__grid--plain reveal">
+      <div class="proof__cell"><p class="proof__n num">9<span>+</span></p><p class="proof__t">anos em tecnologia</p><p class="proof__d">Do suporte à engenharia de sistemas.</p></div>
+      <div class="proof__cell"><p class="proof__n num">100<span>+</span></p><p class="proof__t">melhorias entregues</p><p class="proof__d">Em sistemas críticos, sem parar a operação.</p></div>
+      <div class="proof__cell"><p class="proof__n num">99<span>%</span></p><p class="proof__t">de SLA sustentado</p><p class="proof__d">Nos sistemas críticos que sustentou nos últimos 6 anos.</p></div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="section__head reveal">
+      <p class="eyebrow">A empresa</p>
+      <h2 class="section__title">Rory Systems em fatos</h2>
+    </div>
+    <dl class="facts reveal">
+      <div><dt>Fundação</dt><dd>2020, em Blumenau, SC</dd></div>
+      <div><dt>Atendimento presencial</dt><dd>Todo o Vale do Itajaí: Blumenau, Timbó, Indaial e região, com reunião agendada</dd></div>
+      <div><dt>Atendimento remoto</dt><dd>Todo o Brasil</dd></div>
+      <div><dt>Tecnologias principais</dt><dd>C# e .NET, Flutter e Python</dd></div>
+      <div><dt>Projetos no ar</dt><dd><a href="https://www.eisencare.com" target="_blank" rel="noopener">EisenCare</a>, <a href="https://hogarsys.rorysystems.com" target="_blank" rel="noopener">HogarSys</a>, <a href="https://www.m7marcenaria.com" target="_blank" rel="noopener">M7 Marcenaria</a> e <a href="/oficina_dos_guri/">Oficina Dos Guri</a></dd></div>
+      <div><dt>Avaliações de clientes</dt><dd>2 avaliações, ambas com 5 estrelas</dd></div>
+      <div><dt>Razão social</dt><dd>Rory Systems Ltda · CNPJ 68.744.185/0001-82</dd></div>
+      <div><dt>Contato</dt><dd>comercial@rorysystems.com · WhatsApp (47) 99268-1391, de segunda a sexta, das 9h às 18h</dd></div>
+    </dl>
+  </section>
+  <section class="section shell">
+    <div class="section__head reveal">
+      <p class="eyebrow">Como trabalhamos</p>
+      <h2 class="section__title">Quatro fases, sempre nesta ordem</h2>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><p class="step__n">Fase 01</p><h3 class="step__h">Entendimento</h3><p class="step__p">Lê-se o sistema, ou o problema de negócio, antes de propor qualquer coisa.</p></div>
+      <div class="step is-key"><p class="step__n">Fase 02 · chave</p><h3 class="step__h">Escopo escrito</h3><p class="step__p">O que está dentro e o que está fora, em documento assinado. Derruba 90% dos retornos.</p></div>
+      <div class="step"><p class="step__n">Fase 03</p><h3 class="step__h">Execução</h3><p class="step__p">Ciclos curtos, com o que já está pronto sempre visível e testável.</p></div>
+      <div class="step"><p class="step__n">Fase 04</p><h3 class="step__h">Sustentação</h3><p class="step__p">Depois da entrega, o sistema continua tendo dono e acompanhamento.</p></div>
+    </div>
+  </section>
+  <section class="section shell">
+    <div class="cta-final reveal">
+      <p class="eyebrow" style="justify-content:center">Próximo passo</p>
+      <h2>Vamos conversar?</h2>
+      <p>Um sistema com problema ou uma ideia que ainda não saiu do papel. Quem responde é o Bryan.</p>
+      <div class="hero__cta" style="justify-content:center">
+        <a class="btn btn--primary" href="https://wa.me/5547992681391?text=Ol%C3%A1%2C%20Bryan.%20Vim%20pela%20p%C3%A1gina%20Sobre%20da%20Rory%20Systems." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn--ghost" href="/#contato">Mandar mensagem pelo site</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="shell">
+    <nav class="foot__nav" aria-label="Páginas do site">
+      <a href="/criacao-de-sites-blumenau/">Criação de sites em Blumenau</a>
+      <a href="/desenvolvimento-de-aplicativos-blumenau/">Aplicativos em Blumenau</a>
+      <a href="/sistema-para-barbearia/">Sistema para barbearia</a>
+      <a href="/sistema-para-arquitetos/">Sistema para arquitetos</a>
+      <a href="/sobre/">Sobre</a>
+      <a href="/faq/">Perguntas frequentes</a>
+    </nav>
+    <div class="foot__in">
+      <span>© 2026 Rory Systems · Blumenau, SC · desde 2020</span>
+      <span>Rory Systems Ltda · <span class="foot__nw">CNPJ 68.744.185/0001-82</span></span>
+      <span>rorysystems.com · <a class="foot__link" href="https://www.instagram.com/rory.systems" target="_blank" rel="noopener">@rory.systems</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
